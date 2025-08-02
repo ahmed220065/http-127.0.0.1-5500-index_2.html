@@ -1,0 +1,67 @@
+/* عام الموقع */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f8f9fa;
+  color: #ff5252;
+  line-height: 1.7;
+}
+
+/* القسم الرئيسي */
+.hero {
+  background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://source.unsplash.com/random/1600x900/?art,painting') no-repeat center center/cover;
+  height: 100vh;
+  padding-top: 80px;
+}
+
+/* التنقل الثابت */
+.navbar-brand {
+  font-weight: bold;
+  font-size: 1.5rem;
+}
+
+/* الأقسام */
+section {
+  padding-top: 100px;
+  padding-bottom: 60px;
+}
+
+/* معرض الأعمال */
+#gallery .card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: none;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+#gallery .card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+#gallery img {
+  height: 250px;
+  object-fit: cover;
+  transition: 0.5s;
+}
+
+#gallery img:hover {
+  transform: scale(1.1);
+}
+
+/* النموذج */
+form {
+  border: 1px solid #ddd;
+  padding: 30px;
+  border-radius: 10px;
+  background-color: white;
+}
+
+/* التغذية الراجعة */
+.alert {
+  margin-top: 20px;
+}
+
+/* التذييل */
+footer {
+  margin-top: 50px;
+}
